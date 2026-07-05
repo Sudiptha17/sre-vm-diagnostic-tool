@@ -3,7 +3,7 @@
 set -euo pipefail
 
 RG_NAME="rg-sre-project-demo"
-LOCATION="eastus"
+LOCATION="australiaeast"
 VM_NAME="vm-sre-demo"
 ADMIN_USER="azureuser"
 VM_SIZE="Standard_B1s"
