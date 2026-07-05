@@ -1,0 +1,7 @@
+INFO Application started
+WARNING Disk usage is above 80 percent
+ERROR Failed to connect to service
+INFO Retrying request
+ERROR Timeout while connecting to database
+CRITICAL Service unavailable
+INFO Application stopped
