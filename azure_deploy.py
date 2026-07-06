@@ -37,7 +37,7 @@ def deploy_azure_vm() -> None:
     Deploys a low-cost Azure VM using Azure CLI through a Bash script.
     """
     print("\nStarting Azure VM deployment...")
-    print("This uses Standard_B1s, Standard HDD, and auto-shutdown.")
+    print("This uses an available low-cost B-series VM, Standard HDD, and auto-shutdown.")
     run_script("deploy_vm.sh")
 
 
